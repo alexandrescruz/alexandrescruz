@@ -6,8 +6,23 @@ Desenvolvedor em formação com foco em soluções práticas, interfaces funcion
 
 - 🔧 Desenvolvimento de aplicações com foco em lógica, organização e clareza de código
 - 📱 Criação de projetos mobile e web com atenção à experiência do usuário
-- 🧠 Interesse em Python, Java, SQL, Javascript, React, Django e Spring boot. Desenvolvimento de interfaces e resolução de problemas reais
+- 🧠 Interesse em Python, Java, SQL, JavaScript, React, Django e Spring Boot
+- ☁️ Aprimorando conhecimentos em Cloud Computing e Google Cloud Platform (GCP)
 - 🚀 Buscando oportunidades para crescer profissionalmente, colaborar em projetos e aprender com times e desafios reais
+
+## 🎓 Certificações e Skill Badges
+
+### Google Cloud
+
+<a href="https://www.skills.google/public_profiles/949bb0dc-8980-4c90-b93f-beb436b8a478/badges/30550973">
+  <img src="https://cdn.qwiklabs.com/u%2F9pwniO%2F8NCA90sZ%2FIR8GjFjPIoS6WDZ4ug%2FKpn5n0%3D" alt="Cloud Engineering" width="150"/>
+</a>
+
+**Cloud Engineering**  
+Emitido por: Google Cloud  
+Conquistado em: Dezembro de 2026  
+
+[Verificar credencial](https://www.skills.google/public_profiles/949bb0dc-8980-4c90-b93f-beb436b8a478/badges/30550973)
 
 ## Projetos em destaque
 
@@ -26,10 +41,12 @@ Desenvolvedor em formação com foco em soluções práticas, interfaces funcion
 - Java
 - React
 - Django
-- Spring boot
+- Spring Boot
 - Git e GitHub
 - PostgreSQL
 - Lógica de programação
+- Google Cloud Platform (GCP) — em desenvolvimento
+- Cloud Computing — em desenvolvimento
 
 ## Objetivo profissional
 
@@ -38,8 +55,8 @@ Construir uma carreira em tecnologia, contribuindo para projetos inovadores, apr
 ## Contato
 
 - [GitHub](https://github.com/alexandrescruz)
-- [Linkedin](https://www.linkedin.com/in/alexandrecruz1/)
-- [Email](alexandrescruzwork@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/alexandrecruz1/)
+- [Email](mailto:alexandrescruzwork@gmail.com)
 - Disponível para oportunidades, colaborações e projetos de tecnologia
 
 Seja bem-vindo ao meu perfil e aos meus projetos.
